@@ -136,7 +136,7 @@ function setStats(){let items=(mode==="round"||mode==="chapter")?questions():[];
 function setMode(newMode,newRound){
  mode=newMode;if(newRound)round=newRound;
  if(mode==="review")reviewQuestionIds=StudyStore.due("kwater").map(q=>q.id);
- idx=0;
+ idx=(mode==='round'||mode==='chapter'||mode==='review')?Number(store.drafts[examKey()]?.position)||0:0;
  $("#chapter-container").hidden=mode!=="chapter";
  document.querySelectorAll("#modes button").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.mode===mode&&(mode!=="round"||Number(b.dataset.round)===round))));
  render()
@@ -150,10 +150,10 @@ function finishAttempt(){
  d.submitted=true;d.finished=Date.now();
  const score=correctlyAnswered(items,d.answers);
  store.history.unshift({key:examKey(),mode,round,chapter,count:items.length,answered,correct:score,date:new Date().toISOString()});
- store.history=store.history.slice(0,100);
+ // Keep the cumulative history across releases and retries.
  for(const q of items)QuizTrust.validateMath(q);
   for(const q of items){StudyStore.record("kwater",q,{correct:d.answers[q.id]===q.answer,graded:QuizTrust.gradeable(q,"kwater"),durationMs:d.durations?.[q.id]??null,attemptId:examKey()+":"+d.finished+":"+q.id})}
- StudyStore.addSession("kwater",{kind:mode,round,chapter,questionCount:items.length,answered,correct:score,gradedCount:items.filter(q=>QuizTrust.gradeable(q,"kwater")).length});
+ StudyStore.addSession("kwater",{id:examKey()+":"+d.finished,kind:mode,round,chapter,questionCount:items.length,answered,correct:score,gradedCount:items.filter(q=>QuizTrust.gradeable(q,"kwater")).length,at:new Date(d.finished).toISOString(),answers:{...d.answers},ids:items.map(q=>q.id)});
  persist();render();
 }
 function renderUnitCatalog(items,d){
@@ -251,7 +251,7 @@ function renderAnalytics(){
 }
 function renderHistory(){
  setStats();
- $("#main-content").innerHTML='<h2>나의 학습 기록</h2><p>이 브라우저에서 제출한 모의고사 채점 결과입니다. 계정·서버에 누적되지 않습니다.</p>'+
+ $("#main-content").innerHTML='<h2>나의 학습 기록</h2><p>이 브라우저에 누적된 모든 모의고사 제출 기록입니다. 업데이트나 재응시로 삭제하지 않습니다. 다른 브라우저·기기에는 자동 동기화되지 않습니다.</p>'+
  (store.history.length?store.history.map(v=>'<div class="source-item" style="margin:9px 0"><b>'+esc(v.mode==="round"?"신규 "+v.round+"회차":"단원별 "+v.chapter)+'</b> · '+esc(v.correct)+' / '+esc(v.count)+'문항 <span class="tiny">'+esc(new Date(v.date).toLocaleDateString("ko-KR"))+'</span></div>').join(""):'<div class="notice">아직 제출한 모의고사 기록이 없습니다.</div>');
 }
 async function init(){

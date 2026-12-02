@@ -16,7 +16,7 @@ function count(n){return Number.isSafeInteger(n)&&n>=0&&n<=1e9}
 function date(v){return v===null||typeof v==='string'&&Number.isFinite(Date.parse(v))}
 function valid(doc,subject){
  if(!ownObject(doc)||doc.schemaVersion!==1||doc.subject!==subject||!ownObject(doc.items)||!Array.isArray(doc.events)||!Array.isArray(doc.sessions))return false;
- if(Object.keys(doc.items).length>100000||doc.events.length>100000||doc.sessions.length>10000)return false;
+ // Do not invalidate existing cumulative records solely because of their length.
  for(const [id,p] of Object.entries(doc.items)){
   if(!safeID(id)||!ownObject(p)||p.id!==id||!['attempts','correct','wrong','pending'].every(k=>count(p[k]))||p.correct+p.wrong+p.pending!==p.attempts)return false;
   if(!date(p.lastAt)||!date(p.nextDueAt)||!(p.stage===null||[0,1,2,3].includes(p.stage))||typeof p.bookmark!=='boolean'||typeof p.memo!=='string'||p.memo.length>5000)return false;
@@ -24,7 +24,7 @@ function valid(doc,subject){
  }
  return doc.events.every(e=>ownObject(e)&&safeID(e.id)&&typeof e.at==='string'&&date(e.at)&&typeof e.graded==='boolean'&&(e.correct===null||typeof e.correct==='boolean')&&(e.durationMs===null||Number.isFinite(e.durationMs)&&e.durationMs>=0)&&typeof e.chapter==='string')&&doc.sessions.every(s=>ownObject(s)&&typeof s.at==='string'&&date(s.at));
 }
-function load(subject){if(!SUBJECTS.includes(subject))throw Error('알 수 없는 과목입니다.');if(memory[subject])return memory[subject];const raw=readLegacy(PREFIX+subject);return memory[subject]=valid(raw,subject)?raw:empty(subject)}
+function load(subject){if(!SUBJECTS.includes(subject))throw Error('알 수 없는 과목입니다.');if(memory[subject])return memory[subject];const rawText=getRaw(PREFIX+subject);if(rawText===null){if(!storageOK)throw Error('학습 기록 저장소에 접근할 수 없습니다.');return memory[subject]=empty(subject)}let raw;try{raw=JSON.parse(rawText)}catch{}if(!valid(raw,subject))throw Error('기존 학습 기록의 형식을 확인할 수 없습니다. 원본을 보존했으며 자동 초기화하지 않습니다.');return memory[subject]=raw}
 function write(subject){const doc=load(subject);doc.updatedAt=new Date().toISOString();return writeLegacy(PREFIX+subject,doc)}
 function fresh(id){return {id,attempts:0,correct:0,wrong:0,pending:0,lastAt:null,lastDurationMs:null,totalDurationMs:null,bookmark:false,memo:'',chapter:null,topic:null,stage:null,nextDueAt:null,lastCorrect:null}}
 function item(subject,id){if(!safeID(id))throw Error('문항 ID 형식 오류');const d=load(subject);if(!Object.hasOwn(d.items,id))d.items[id]=fresh(id);return d.items[id]}
@@ -104,5 +104,7 @@ async function importFile(subject,file){const parsed=await parseFile(file);const
 async function importAll(file){const p=await parseFile(file);if(p.format!=='quiz500-study-all'||p.version!==1||!Array.isArray(p.subjects)||p.subjects.length!==3||new Set(p.subjects.map(x=>x.subject)).size!==3)throw Error('전체 과목 백업 파일이 아닙니다.');for(const s of SUBJECTS)validateBackup(p.subjects.find(x=>x.subject===s)||{},s);const extra=p.extras?.wirelessFirstPass7Day??null;if(extra&&!validSevenDay(extra))throw Error('무선공학 1회독 진도 형식이 올바르지 않습니다.');if(!root.confirm('세 과목의 학습 기록과 포함된 1회독 진도를 백업으로 교체할까요?'))return false;return applyBackups(p.subjects,extra)}
 function reset(subject){memory[subject]=empty(subject);memory[subject].migrations=['legacy-v2:'+oldKeys[subject],'legacy-mock-sessions-v1'];write(subject);if(subject!=='kwater')writeLegacy(oldKeys[subject],legacySnapshot(subject));}
 root.addEventListener?.('quiz-storage-error',()=>{if(!root.document?.body||document.getElementById('storage-error'))return;const notice=document.createElement('p');notice.id='storage-error';notice.setAttribute('role','alert');notice.style.cssText='padding:16px;background:#fff2da;color:#603600;border:2px solid #825100';notice.textContent='브라우저 저장이 차단되었거나 공간이 부족합니다. 기록 JSON을 내보내 보관하세요. 새로고침하면 저장되지 않은 기록이 사라질 수 있습니다.';document.body.prepend(notice)});
+// Other tabs may have saved newer canonical records. Re-read after a storage event.
+root.addEventListener?.('storage',e=>{if(typeof e.key==='string'&&e.key.startsWith(PREFIX)){const subject=e.key.slice(PREFIX.length);if(SUBJECTS.includes(subject))delete memory[subject]}});
 root.StudyStore={getRaw,setRaw,removeRaw,readLegacy,writeLegacy,hydrate,load,item,record,setBookmark,setMemo,due,stats,addSession,backup,exportFile,importFile,exportAll,importAll,legacyKey:s=>oldKeys[s],storageOK:()=>storageOK,reset,validateBackup};
 })(window);
