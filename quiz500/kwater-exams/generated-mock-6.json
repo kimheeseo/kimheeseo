@@ -1,0 +1,1177 @@
+{
+  "metadata": {
+    "title": "K-water 전자통신 6회차 예상문제",
+    "totalQuestions": 40,
+    "createdDate": "2026-12-03",
+    "note": "독립 개념형·수치 변형, 비공식, 외부 검수 미완료"
+  },
+  "rounds": [
+    {
+      "round": 6,
+      "exam": "K-water 독립 제작 예상 모의고사",
+      "durationMinutes": 40,
+      "questions": [
+        {
+          "id": "KW-ORIG-6-01",
+          "number": 1,
+          "round": 6,
+          "origin": "독립 창작 예상문항",
+          "isOfficial": false,
+          "chapter": "수자원·수처리",
+          "topic": "정수처리 공정",
+          "kind": "K-water 창작 모의고사 6회차",
+          "difficulty": "중",
+          "question": "활성탄 흡착에 적합한 제거 대상은?",
+          "options": [
+            "모든 물 분자",
+            "관로 마찰",
+            "정수압",
+            "맛·냄새 유발 유기물"
+          ],
+          "answer": 3,
+          "explanation": "활성탄의 큰 표면적이 유기물 흡착에 유리하다.",
+          "relation": "기존 영역·난이도 분포 기반 독립 개념 및 수치 변형",
+          "status": "auto",
+          "reviewStatus": "구조 검사 완료, 전문 검수 미완료",
+          "source": {
+            "name": "K-water 독립 제작 예상문제 (공식 기출 아님)",
+            "url": null,
+            "checkedDate": "2026-12-03",
+            "type": "자체 창작"
+          }
+        },
+        {
+          "id": "KW-ORIG-6-02",
+          "number": 2,
+          "round": 6,
+          "origin": "독립 창작 예상문항",
+          "isOfficial": false,
+          "chapter": "수자원·수처리",
+          "topic": "용수 사용량·요금",
+          "kind": "K-water 창작 모의고사 6회차",
+          "difficulty": "중",
+          "question": "기본료 2,000원, 사용량 45 m³, 단가 550원/m³인 가상 수도 요금 합계는?",
+          "options": [
+            "2550 원",
+            "28750 원",
+            "26750 원",
+            "24750 원"
+          ],
+          "answer": 2,
+          "explanation": "2,000+45×550=26750원. 가상 요금제다.",
+          "relation": "기존 영역·난이도 분포 기반 독립 개념 및 수치 변형",
+          "status": "auto",
+          "reviewStatus": "구조 검사 완료, 전문 검수 미완료",
+          "source": {
+            "name": "K-water 독립 제작 예상문제 (공식 기출 아님)",
+            "url": null,
+            "checkedDate": "2026-12-03",
+            "type": "자체 창작"
+          }
+        },
+        {
+          "id": "KW-ORIG-6-03",
+          "number": 3,
+          "round": 6,
+          "origin": "독립 창작 예상문항",
+          "isOfficial": false,
+          "chapter": "수자원·수처리",
+          "topic": "유역 물환경관리",
+          "kind": "K-water 창작 모의고사 6회차",
+          "difficulty": "중",
+          "question": "처리수 재이용의 주된 수자원 효과는?",
+          "options": [
+            "증발량 영구 제거",
+            "신규 취수 부담 감소",
+            "모든 하천 유량 제거",
+            "미처리 방류 확대"
+          ],
+          "answer": 1,
+          "explanation": "용도에 적합한 처리수를 재사용한다.",
+          "relation": "기존 영역·난이도 분포 기반 독립 개념 및 수치 변형",
+          "status": "auto",
+          "reviewStatus": "구조 검사 완료, 전문 검수 미완료",
+          "source": {
+            "name": "K-water 독립 제작 예상문제 (공식 기출 아님)",
+            "url": null,
+            "checkedDate": "2026-12-03",
+            "type": "자체 창작"
+          }
+        },
+        {
+          "id": "KW-ORIG-6-04",
+          "number": 4,
+          "round": 6,
+          "origin": "독립 창작 예상문항",
+          "isOfficial": false,
+          "chapter": "수자원·수처리",
+          "topic": "여과 메커니즘",
+          "kind": "K-water 창작 모의고사 6회차",
+          "difficulty": "중",
+          "question": "여과면적 6 m², 여과속도 18 m/h일 때 처리유량은?",
+          "options": [
+            "216 m³/h",
+            "108 m³/h",
+            "24 m³/h",
+            "3 m³/h"
+          ],
+          "answer": 1,
+          "explanation": "면적×속도=6×18=108.",
+          "relation": "기존 영역·난이도 분포 기반 독립 개념 및 수치 변형",
+          "status": "auto",
+          "reviewStatus": "구조 검사 완료, 전문 검수 미완료",
+          "source": {
+            "name": "K-water 독립 제작 예상문제 (공식 기출 아님)",
+            "url": null,
+            "checkedDate": "2026-12-03",
+            "type": "자체 창작"
+          }
+        },
+        {
+          "id": "KW-ORIG-6-05",
+          "number": 5,
+          "round": 6,
+          "origin": "독립 창작 예상문항",
+          "isOfficial": false,
+          "chapter": "수자원·수처리",
+          "topic": "홍수·갈수기 운영",
+          "kind": "K-water 창작 모의고사 6회차",
+          "difficulty": "중",
+          "question": "강우-유출 예측의 주요 입력은?",
+          "options": [
+            "강우량 및 선행 토양수분",
+            "관로 색상",
+            "발전기 전압만",
+            "수도계량기 글자 크기"
+          ],
+          "answer": 0,
+          "explanation": "유역의 강우와 토양 상태가 유출을 좌우한다.",
+          "relation": "기존 영역·난이도 분포 기반 독립 개념 및 수치 변형",
+          "status": "auto",
+          "reviewStatus": "구조 검사 완료, 전문 검수 미완료",
+          "source": {
+            "name": "K-water 독립 제작 예상문제 (공식 기출 아님)",
+            "url": null,
+            "checkedDate": "2026-12-03",
+            "type": "자체 창작"
+          }
+        },
+        {
+          "id": "KW-ORIG-6-06",
+          "number": 6,
+          "round": 6,
+          "origin": "독립 창작 예상문항",
+          "isOfficial": false,
+          "chapter": "수자원·수처리",
+          "topic": "강수·유량·유사",
+          "kind": "K-water 창작 모의고사 6회차",
+          "difficulty": "중",
+          "question": "댐 유입 23 m³/s, 방류 5 m³/s가 6분 유지된다. 기타 손실을 무시하면 저장량 증가는?",
+          "options": [
+            "8280 m³",
+            "108 m³",
+            "1800 m³",
+            "6480 m³"
+          ],
+          "answer": 3,
+          "explanation": "(유입−방류)×시간=18×6×60.",
+          "relation": "기존 영역·난이도 분포 기반 독립 개념 및 수치 변형",
+          "status": "auto",
+          "reviewStatus": "구조 검사 완료, 전문 검수 미완료",
+          "source": {
+            "name": "K-water 독립 제작 예상문제 (공식 기출 아님)",
+            "url": null,
+            "checkedDate": "2026-12-03",
+            "type": "자체 창작"
+          }
+        },
+        {
+          "id": "KW-ORIG-6-07",
+          "number": 7,
+          "round": 6,
+          "origin": "독립 창작 예상문항",
+          "isOfficial": false,
+          "chapter": "수자원·수처리",
+          "topic": "공기업·공공서비스",
+          "kind": "K-water 창작 모의고사 6회차",
+          "difficulty": "중",
+          "question": "수위계 지시가 비정상 급변하면 우선 무엇을 하는가?",
+          "options": [
+            "과거 데이터 삭제",
+            "센서 영구 폐기",
+            "독립 계측값·현장 상태 대조",
+            "즉시 정상으로 확정"
+          ],
+          "answer": 2,
+          "explanation": "실제 변화인지 계측 이상인지 판단한다.",
+          "relation": "기존 영역·난이도 분포 기반 독립 개념 및 수치 변형",
+          "status": "auto",
+          "reviewStatus": "구조 검사 완료, 전문 검수 미완료",
+          "source": {
+            "name": "K-water 독립 제작 예상문제 (공식 기출 아님)",
+            "url": null,
+            "checkedDate": "2026-12-03",
+            "type": "자체 창작"
+          }
+        },
+        {
+          "id": "KW-ORIG-6-08",
+          "number": 8,
+          "round": 6,
+          "origin": "독립 창작 예상문항",
+          "isOfficial": false,
+          "chapter": "수자원·수처리",
+          "topic": "댐 구조·재료",
+          "kind": "K-water 창작 모의고사 6회차",
+          "difficulty": "중",
+          "question": "물의 밀도 1000 kg/m³, g=10 m/s²일 때 수심 18 m의 게이지압은?",
+          "options": [
+            "1800 kPa",
+            "90 kPa",
+            "180 kPa",
+            "18 kPa"
+          ],
+          "answer": 2,
+          "explanation": "ρgh=180000 Pa=180 kPa.",
+          "relation": "기존 영역·난이도 분포 기반 독립 개념 및 수치 변형",
+          "status": "auto",
+          "reviewStatus": "구조 검사 완료, 전문 검수 미완료",
+          "source": {
+            "name": "K-water 독립 제작 예상문제 (공식 기출 아님)",
+            "url": null,
+            "checkedDate": "2026-12-03",
+            "type": "자체 창작"
+          }
+        },
+        {
+          "id": "KW-ORIG-6-09",
+          "number": 9,
+          "round": 6,
+          "origin": "독립 창작 예상문항",
+          "isOfficial": false,
+          "chapter": "수자원·수처리",
+          "topic": "보·취수시설",
+          "kind": "K-water 창작 모의고사 6회차",
+          "difficulty": "중",
+          "question": "관로 수격작용의 대표 원인은?",
+          "options": [
+            "배수지 도색",
+            "밸브 급폐쇄",
+            "센서 교정",
+            "관망 지도 작성"
+          ],
+          "answer": 1,
+          "explanation": "급격한 유속 변화가 압력파를 만든다.",
+          "relation": "기존 영역·난이도 분포 기반 독립 개념 및 수치 변형",
+          "status": "auto",
+          "reviewStatus": "구조 검사 완료, 전문 검수 미완료",
+          "source": {
+            "name": "K-water 독립 제작 예상문제 (공식 기출 아님)",
+            "url": null,
+            "checkedDate": "2026-12-03",
+            "type": "자체 창작"
+          }
+        },
+        {
+          "id": "KW-ORIG-6-10",
+          "number": 10,
+          "round": 6,
+          "origin": "독립 창작 예상문항",
+          "isOfficial": false,
+          "chapter": "수자원·수처리",
+          "topic": "상수도 시스템",
+          "kind": "K-water 창작 모의고사 6회차",
+          "difficulty": "상",
+          "question": "처리유량 6 m³/min, 약품 주입농도 8 mg/L일 때 순수 약품 시간당 질량은?",
+          "options": [
+            "2.88 kg/h",
+            "48 kg/h",
+            "0.288 kg/h",
+            "28.8 kg/h"
+          ],
+          "answer": 0,
+          "explanation": "1 mg/L=1 g/m³. 6×8×60/1000=2.88 kg/h.",
+          "relation": "기존 영역·난이도 분포 기반 독립 개념 및 수치 변형",
+          "status": "auto",
+          "reviewStatus": "구조 검사 완료, 전문 검수 미완료",
+          "source": {
+            "name": "K-water 독립 제작 예상문제 (공식 기출 아님)",
+            "url": null,
+            "checkedDate": "2026-12-03",
+            "type": "자체 창작"
+          }
+        },
+        {
+          "id": "KW-ORIG-6-11",
+          "number": 11,
+          "round": 6,
+          "origin": "독립 창작 예상문항",
+          "isOfficial": false,
+          "chapter": "전자회로·계측",
+          "topic": "LC 발진기",
+          "kind": "K-water 창작 모의고사 6회차",
+          "difficulty": "상",
+          "question": "LC 탱크 L=6 mH, C=8 nF의 공진주파수는? (소수 둘째 자리)",
+          "options": [
+            "45.94 kHz",
+            "11.49 kHz",
+            "144.34 kHz",
+            "22.97 kHz"
+          ],
+          "answer": 3,
+          "explanation": "f₀=1/(2π√LC)≈22.97 kHz.",
+          "relation": "기존 영역·난이도 분포 기반 독립 개념 및 수치 변형",
+          "status": "auto",
+          "reviewStatus": "구조 검사 완료, 전문 검수 미완료",
+          "source": {
+            "name": "K-water 독립 제작 예상문제 (공식 기출 아님)",
+            "url": null,
+            "checkedDate": "2026-12-03",
+            "type": "자체 창작"
+          }
+        },
+        {
+          "id": "KW-ORIG-6-12",
+          "number": 12,
+          "round": 6,
+          "origin": "독립 창작 예상문항",
+          "isOfficial": false,
+          "chapter": "아날로그 변조",
+          "topic": "AM·포락선 검파",
+          "kind": "K-water 창작 모의고사 6회차",
+          "difficulty": "중",
+          "question": "AM 최대 포락선 26 V, 최소 7 V의 변조도는? (백분율)",
+          "options": [
+            "26.92308 %",
+            "73.07692 %",
+            "173.68421 %",
+            "57.57576 %"
+          ],
+          "answer": 3,
+          "explanation": "m=(Vmax−Vmin)/(Vmax+Vmin)=19/33.",
+          "relation": "기존 영역·난이도 분포 기반 독립 개념 및 수치 변형",
+          "status": "auto",
+          "reviewStatus": "구조 검사 완료, 전문 검수 미완료",
+          "source": {
+            "name": "K-water 독립 제작 예상문제 (공식 기출 아님)",
+            "url": null,
+            "checkedDate": "2026-12-03",
+            "type": "자체 창작"
+          }
+        },
+        {
+          "id": "KW-ORIG-6-13",
+          "number": 13,
+          "round": 6,
+          "origin": "독립 창작 예상문항",
+          "isOfficial": false,
+          "chapter": "디지털화와 다중화",
+          "topic": "표본화·PCM",
+          "kind": "K-water 창작 모의고사 6회차",
+          "difficulty": "상",
+          "question": "PCM 표본화율 18 ksample/s, 표본당 8 bit인 모노 신호의 비트율은?",
+          "options": [
+            "288 kb/s",
+            "72 kb/s",
+            "144 kb/s",
+            "26 kb/s"
+          ],
+          "answer": 2,
+          "explanation": "R=fs×n=18×8.",
+          "relation": "기존 영역·난이도 분포 기반 독립 개념 및 수치 변형",
+          "status": "auto",
+          "reviewStatus": "구조 검사 완료, 전문 검수 미완료",
+          "source": {
+            "name": "K-water 독립 제작 예상문제 (공식 기출 아님)",
+            "url": null,
+            "checkedDate": "2026-12-03",
+            "type": "자체 창작"
+          }
+        },
+        {
+          "id": "KW-ORIG-6-14",
+          "number": 14,
+          "round": 6,
+          "origin": "독립 창작 예상문항",
+          "isOfficial": false,
+          "chapter": "정보·부호이론",
+          "topic": "해밍 코드",
+          "kind": "K-water 창작 모의고사 6회차",
+          "difficulty": "상",
+          "question": "정보비트 12개의 단일 오류 정정 해밍 코드 최소 검사비트 수는?",
+          "options": [
+            "7 bit",
+            "5 bit",
+            "4 bit",
+            "6 bit"
+          ],
+          "answer": 1,
+          "explanation": "2^p≥m+p+1의 최소 p=5.",
+          "relation": "기존 영역·난이도 분포 기반 독립 개념 및 수치 변형",
+          "status": "auto",
+          "reviewStatus": "구조 검사 완료, 전문 검수 미완료",
+          "source": {
+            "name": "K-water 독립 제작 예상문제 (공식 기출 아님)",
+            "url": null,
+            "checkedDate": "2026-12-03",
+            "type": "자체 창작"
+          }
+        },
+        {
+          "id": "KW-ORIG-6-15",
+          "number": 15,
+          "round": 6,
+          "origin": "독립 창작 예상문항",
+          "isOfficial": false,
+          "chapter": "디지털 전송",
+          "topic": "디지털방송 전송",
+          "kind": "K-water 창작 모의고사 6회차",
+          "difficulty": "중",
+          "question": "64-QAM을 8 Mbaud로 전송할 때 부호화 제외 비트율은?",
+          "options": [
+            "48 Mb/s",
+            "40 Mb/s",
+            "56 Mb/s",
+            "8 Mb/s"
+          ],
+          "answer": 0,
+          "explanation": "log₂M=6, R=6×8.",
+          "relation": "기존 영역·난이도 분포 기반 독립 개념 및 수치 변형",
+          "status": "auto",
+          "reviewStatus": "구조 검사 완료, 전문 검수 미완료",
+          "source": {
+            "name": "K-water 독립 제작 예상문제 (공식 기출 아님)",
+            "url": null,
+            "checkedDate": "2026-12-03",
+            "type": "자체 창작"
+          }
+        },
+        {
+          "id": "KW-ORIG-6-16",
+          "number": 16,
+          "round": 6,
+          "origin": "독립 창작 예상문항",
+          "isOfficial": false,
+          "chapter": "신호와 시스템",
+          "topic": "기본주파수",
+          "kind": "K-water 창작 모의고사 6회차",
+          "difficulty": "상",
+          "question": "x(t)=cos(2π·360t)+sin(2π·420t)의 기본주파수는?",
+          "options": [
+            "60 Hz",
+            "360 Hz",
+            "420 Hz",
+            "780 Hz"
+          ],
+          "answer": 0,
+          "explanation": "두 주파수의 최대공약수는 60 Hz.",
+          "relation": "기존 영역·난이도 분포 기반 독립 개념 및 수치 변형",
+          "status": "auto",
+          "reviewStatus": "구조 검사 완료, 전문 검수 미완료",
+          "source": {
+            "name": "K-water 독립 제작 예상문제 (공식 기출 아님)",
+            "url": null,
+            "checkedDate": "2026-12-03",
+            "type": "자체 창작"
+          }
+        },
+        {
+          "id": "KW-ORIG-6-17",
+          "number": 17,
+          "round": 6,
+          "origin": "독립 창작 예상문항",
+          "isOfficial": false,
+          "chapter": "정보·부호이론",
+          "topic": "CRC·오류검출",
+          "kind": "K-water 창작 모의고사 6회차",
+          "difficulty": "중",
+          "question": "CRC 생성다항식 차수가 6일 때 검사비트 수는?",
+          "options": [
+            "5 bit",
+            "7 bit",
+            "12 bit",
+            "6 bit"
+          ],
+          "answer": 3,
+          "explanation": "나머지 길이는 생성다항식 차수 6와 같다.",
+          "relation": "기존 영역·난이도 분포 기반 독립 개념 및 수치 변형",
+          "status": "auto",
+          "reviewStatus": "구조 검사 완료, 전문 검수 미완료",
+          "source": {
+            "name": "K-water 독립 제작 예상문제 (공식 기출 아님)",
+            "url": null,
+            "checkedDate": "2026-12-03",
+            "type": "자체 창작"
+          }
+        },
+        {
+          "id": "KW-ORIG-6-18",
+          "number": 18,
+          "round": 6,
+          "origin": "독립 창작 예상문항",
+          "isOfficial": false,
+          "chapter": "정보·부호이론",
+          "topic": "연집오류·인터리버",
+          "kind": "K-water 창작 모의고사 6회차",
+          "difficulty": "상",
+          "question": "깊이 7의 라운드로빈 인터리버에서 6개 연속 비트에 오류가 생겼다. 역인터리빙의 효과는?",
+          "options": [
+            "항상 한 코드워드에 집중",
+            "전송률이 깊이만큼 증가",
+            "오류가 여러 코드워드에 분산될 수 있다",
+            "모든 오류 자동 정정"
+          ],
+          "answer": 2,
+          "explanation": "인터리빙은 오류를 분산시키지만 자체 정정하지 않는다.",
+          "relation": "기존 영역·난이도 분포 기반 독립 개념 및 수치 변형",
+          "status": "auto",
+          "reviewStatus": "구조 검사 완료, 전문 검수 미완료",
+          "source": {
+            "name": "K-water 독립 제작 예상문제 (공식 기출 아님)",
+            "url": null,
+            "checkedDate": "2026-12-03",
+            "type": "자체 창작"
+          }
+        },
+        {
+          "id": "KW-ORIG-6-19",
+          "number": 19,
+          "round": 6,
+          "origin": "독립 창작 예상문항",
+          "isOfficial": false,
+          "chapter": "디지털 전송",
+          "topic": "모뎀·등화",
+          "kind": "K-water 창작 모의고사 6회차",
+          "difficulty": "중",
+          "question": "심볼률 6 Mbaud인 이상적 기저대역 PAM의 영 ISI 최소 저역통과 대역폭은? (양의 주파수 기준)",
+          "options": [
+            "1.5 MHz",
+            "3 MHz",
+            "6 MHz",
+            "12 MHz"
+          ],
+          "answer": 1,
+          "explanation": "Nyquist 최소 대역폭 Rs/2=6/2.",
+          "relation": "기존 영역·난이도 분포 기반 독립 개념 및 수치 변형",
+          "status": "auto",
+          "reviewStatus": "구조 검사 완료, 전문 검수 미완료",
+          "source": {
+            "name": "K-water 독립 제작 예상문제 (공식 기출 아님)",
+            "url": null,
+            "checkedDate": "2026-12-03",
+            "type": "자체 창작"
+          }
+        },
+        {
+          "id": "KW-ORIG-6-20",
+          "number": 20,
+          "round": 6,
+          "origin": "독립 창작 예상문항",
+          "isOfficial": false,
+          "chapter": "디지털화와 다중화",
+          "topic": "영상 비트율·대역폭",
+          "kind": "K-water 창작 모의고사 6회차",
+          "difficulty": "상",
+          "question": "무압축 960×540, 24 bit/픽셀, 35 frame/s 영상의 비트율은?",
+          "options": [
+            "54.432 Mb/s",
+            "435.456 Mb/s",
+            "145.152 Mb/s",
+            "870.912 Mb/s"
+          ],
+          "answer": 1,
+          "explanation": "가로×세로×24×fps/10⁶=435.456 Mb/s.",
+          "relation": "기존 영역·난이도 분포 기반 독립 개념 및 수치 변형",
+          "status": "auto",
+          "reviewStatus": "구조 검사 완료, 전문 검수 미완료",
+          "source": {
+            "name": "K-water 독립 제작 예상문제 (공식 기출 아님)",
+            "url": null,
+            "checkedDate": "2026-12-03",
+            "type": "자체 창작"
+          }
+        },
+        {
+          "id": "KW-ORIG-6-21",
+          "number": 21,
+          "round": 6,
+          "origin": "독립 창작 예상문항",
+          "isOfficial": false,
+          "chapter": "통신 프로토콜",
+          "topic": "IPv6",
+          "kind": "K-water 창작 모의고사 6회차",
+          "difficulty": "중",
+          "question": "IPv6의 이웃 탐색 기능은 무엇인가?",
+          "options": [
+            "ICMPv6 NDP",
+            "FTP",
+            "DNS",
+            "TCP SYN"
+          ],
+          "answer": 0,
+          "explanation": "NDP는 ICMPv6로 이웃을 탐색한다.",
+          "relation": "기존 영역·난이도 분포 기반 독립 개념 및 수치 변형",
+          "status": "auto",
+          "reviewStatus": "구조 검사 완료, 전문 검수 미완료",
+          "source": {
+            "name": "K-water 독립 제작 예상문제 (공식 기출 아님)",
+            "url": null,
+            "checkedDate": "2026-12-03",
+            "type": "자체 창작"
+          }
+        },
+        {
+          "id": "KW-ORIG-6-22",
+          "number": 22,
+          "round": 6,
+          "origin": "독립 창작 예상문항",
+          "isOfficial": false,
+          "chapter": "무선 네트워크",
+          "topic": "CSMA/CA·Ad-hoc",
+          "kind": "K-water 창작 모의고사 6회차",
+          "difficulty": "중",
+          "question": "서로 감지하지 못하는 단말이 같은 AP로 송신할 때 생기는 문제는?",
+          "options": [
+            "경로 루프",
+            "IP 단편화",
+            "노출 단말",
+            "숨은 단말"
+          ],
+          "answer": 3,
+          "explanation": "AP에서 동시 송신 충돌이 발생할 수 있다.",
+          "relation": "기존 영역·난이도 분포 기반 독립 개념 및 수치 변형",
+          "status": "auto",
+          "reviewStatus": "구조 검사 완료, 전문 검수 미완료",
+          "source": {
+            "name": "K-water 독립 제작 예상문제 (공식 기출 아님)",
+            "url": null,
+            "checkedDate": "2026-12-03",
+            "type": "자체 창작"
+          }
+        },
+        {
+          "id": "KW-ORIG-6-23",
+          "number": 23,
+          "round": 6,
+          "origin": "독립 창작 예상문항",
+          "isOfficial": false,
+          "chapter": "통신 프로토콜",
+          "topic": "DHCP·RIP·SNMP",
+          "kind": "K-water 창작 모의고사 6회차",
+          "difficulty": "중",
+          "question": "RIP 기본 메트릭은?",
+          "options": [
+            "MAC 길이",
+            "체크섬",
+            "홉 수",
+            "광출력"
+          ],
+          "answer": 2,
+          "explanation": "RIP는 홉 수를 사용한다.",
+          "relation": "기존 영역·난이도 분포 기반 독립 개념 및 수치 변형",
+          "status": "auto",
+          "reviewStatus": "구조 검사 완료, 전문 검수 미완료",
+          "source": {
+            "name": "K-water 독립 제작 예상문제 (공식 기출 아님)",
+            "url": null,
+            "checkedDate": "2026-12-03",
+            "type": "자체 창작"
+          }
+        },
+        {
+          "id": "KW-ORIG-6-24",
+          "number": 24,
+          "round": 6,
+          "origin": "독립 창작 예상문항",
+          "isOfficial": false,
+          "chapter": "아날로그 변조",
+          "topic": "FM·PM 변조지수",
+          "kind": "K-water 창작 모의고사 6회차",
+          "difficulty": "상",
+          "question": "FM 최대 주파수 편이 19 kHz, 변조 주파수 6 kHz의 Carson 근사 대역폭은?",
+          "options": [
+            "38 kHz",
+            "12 kHz",
+            "50 kHz",
+            "25 kHz"
+          ],
+          "answer": 2,
+          "explanation": "B≈2(Δf+fm)=50 kHz.",
+          "relation": "기존 영역·난이도 분포 기반 독립 개념 및 수치 변형",
+          "status": "auto",
+          "reviewStatus": "구조 검사 완료, 전문 검수 미완료",
+          "source": {
+            "name": "K-water 독립 제작 예상문제 (공식 기출 아님)",
+            "url": null,
+            "checkedDate": "2026-12-03",
+            "type": "자체 창작"
+          }
+        },
+        {
+          "id": "KW-ORIG-6-25",
+          "number": 25,
+          "round": 6,
+          "origin": "독립 창작 예상문항",
+          "isOfficial": false,
+          "chapter": "이동통신",
+          "topic": "LTE·5G 다중접속",
+          "kind": "K-water 창작 모의고사 6회차",
+          "difficulty": "중",
+          "question": "NR에서 부반송파 간격을 포함하는 개념은?",
+          "options": [
+            "해밍거리",
+            "Numerology",
+            "ARP",
+            "NAT"
+          ],
+          "answer": 1,
+          "explanation": "NR numerology는 OFDM 파라미터를 정의한다.",
+          "relation": "기존 영역·난이도 분포 기반 독립 개념 및 수치 변형",
+          "status": "auto",
+          "reviewStatus": "구조 검사 완료, 전문 검수 미완료",
+          "source": {
+            "name": "K-water 독립 제작 예상문제 (공식 기출 아님)",
+            "url": null,
+            "checkedDate": "2026-12-03",
+            "type": "자체 창작"
+          }
+        },
+        {
+          "id": "KW-ORIG-6-26",
+          "number": 26,
+          "round": 6,
+          "origin": "독립 창작 예상문항",
+          "isOfficial": false,
+          "chapter": "위성통신",
+          "topic": "LEO·GEO",
+          "kind": "K-water 창작 모의고사 6회차",
+          "difficulty": "중",
+          "question": "위성까지 경로 900 km, 전파속도 300,000 km/s일 때 편도 지연은?",
+          "options": [
+            "3 ms",
+            "6 ms",
+            "0.3 ms",
+            "30 ms"
+          ],
+          "answer": 0,
+          "explanation": "d/c=900/300000 s=3 ms.",
+          "relation": "기존 영역·난이도 분포 기반 독립 개념 및 수치 변형",
+          "status": "auto",
+          "reviewStatus": "구조 검사 완료, 전문 검수 미완료",
+          "source": {
+            "name": "K-water 독립 제작 예상문제 (공식 기출 아님)",
+            "url": null,
+            "checkedDate": "2026-12-03",
+            "type": "자체 창작"
+          }
+        },
+        {
+          "id": "KW-ORIG-6-27",
+          "number": 27,
+          "round": 6,
+          "origin": "독립 창작 예상문항",
+          "isOfficial": false,
+          "chapter": "신호와 시스템",
+          "topic": "라플라스 최종값정리",
+          "kind": "K-water 창작 모의고사 6회차",
+          "difficulty": "상",
+          "question": "안정 응답 Y(s)=48/[s(s+8)]의 최종값은?",
+          "options": [
+            "48",
+            "14",
+            "7",
+            "6"
+          ],
+          "answer": 3,
+          "explanation": "lim(s→0) sY(s)=48/8=6.",
+          "relation": "기존 영역·난이도 분포 기반 독립 개념 및 수치 변형",
+          "status": "auto",
+          "reviewStatus": "구조 검사 완료, 전문 검수 미완료",
+          "source": {
+            "name": "K-water 독립 제작 예상문제 (공식 기출 아님)",
+            "url": null,
+            "checkedDate": "2026-12-03",
+            "type": "자체 창작"
+          }
+        },
+        {
+          "id": "KW-ORIG-6-28",
+          "number": 28,
+          "round": 6,
+          "origin": "독립 창작 예상문항",
+          "isOfficial": false,
+          "chapter": "전자회로·계측",
+          "topic": "전기계측기",
+          "kind": "K-water 창작 모의고사 6회차",
+          "difficulty": "중",
+          "question": "0~25 V, 11 bit 이상적 ADC의 1 LSB 크기는? (범위/2^N)",
+          "options": [
+            "24.41406 mV",
+            "6.10352 mV",
+            "2272.72727 mV",
+            "12.20703 mV"
+          ],
+          "answer": 3,
+          "explanation": "LSB=25 V/2^11=12.20703 mV.",
+          "relation": "기존 영역·난이도 분포 기반 독립 개념 및 수치 변형",
+          "status": "auto",
+          "reviewStatus": "구조 검사 완료, 전문 검수 미완료",
+          "source": {
+            "name": "K-water 독립 제작 예상문제 (공식 기출 아님)",
+            "url": null,
+            "checkedDate": "2026-12-03",
+            "type": "자체 창작"
+          }
+        },
+        {
+          "id": "KW-ORIG-6-29",
+          "number": 29,
+          "round": 6,
+          "origin": "독립 창작 예상문항",
+          "isOfficial": false,
+          "chapter": "전자회로·계측",
+          "topic": "전위차계·분압",
+          "kind": "K-water 창작 모의고사 6회차",
+          "difficulty": "중",
+          "question": "18 V 전원에 6 kΩ과 12 kΩ을 직렬 연결했다. 부하 없는 12 kΩ 양단 전압은?",
+          "options": [
+            "18 V",
+            "9 V",
+            "12 V",
+            "6 V"
+          ],
+          "answer": 2,
+          "explanation": "분압=18×2/3=12 V.",
+          "relation": "기존 영역·난이도 분포 기반 독립 개념 및 수치 변형",
+          "status": "auto",
+          "reviewStatus": "구조 검사 완료, 전문 검수 미완료",
+          "source": {
+            "name": "K-water 독립 제작 예상문제 (공식 기출 아님)",
+            "url": null,
+            "checkedDate": "2026-12-03",
+            "type": "자체 창작"
+          }
+        },
+        {
+          "id": "KW-ORIG-6-30",
+          "number": 30,
+          "round": 6,
+          "origin": "독립 창작 예상문항",
+          "isOfficial": false,
+          "chapter": "전자회로·계측",
+          "topic": "이상적 연산증폭기",
+          "kind": "K-water 창작 모의고사 6회차",
+          "difficulty": "중",
+          "question": "이상적 전압 팔로어 입력 2.5 V의 출력은? (선형 동작)",
+          "options": [
+            "1.25 V",
+            "2.5 V",
+            "-2.5 V",
+            "5 V"
+          ],
+          "answer": 1,
+          "explanation": "전압 팔로어의 이득은 1이다.",
+          "relation": "기존 영역·난이도 분포 기반 독립 개념 및 수치 변형",
+          "status": "auto",
+          "reviewStatus": "구조 검사 완료, 전문 검수 미완료",
+          "source": {
+            "name": "K-water 독립 제작 예상문제 (공식 기출 아님)",
+            "url": null,
+            "checkedDate": "2026-12-03",
+            "type": "자체 창작"
+          }
+        },
+        {
+          "id": "KW-ORIG-6-31",
+          "number": 31,
+          "round": 6,
+          "origin": "독립 창작 예상문항",
+          "isOfficial": false,
+          "chapter": "전자회로·계측",
+          "topic": "BJT 바이어스·베이스 전압",
+          "kind": "K-water 창작 모의고사 6회차",
+          "difficulty": "상",
+          "question": "BJT 베이스에 8 V를 6 kΩ으로 연결하고 이미터는 1 kΩ으로 접지한다. β=100, VBE=0.7 V, 활성영역일 때 IB는?",
+          "options": [
+            "68.2243 µA",
+            "6890.65421 µA",
+            "34.11215 µA",
+            "1216.66667 µA"
+          ],
+          "answer": 0,
+          "explanation": "IB=(V−VBE)/(RB+(β+1)RE)=68.2243 µA.",
+          "relation": "기존 영역·난이도 분포 기반 독립 개념 및 수치 변형",
+          "status": "auto",
+          "reviewStatus": "구조 검사 완료, 전문 검수 미완료",
+          "source": {
+            "name": "K-water 독립 제작 예상문제 (공식 기출 아님)",
+            "url": null,
+            "checkedDate": "2026-12-03",
+            "type": "자체 창작"
+          }
+        },
+        {
+          "id": "KW-ORIG-6-32",
+          "number": 32,
+          "round": 6,
+          "origin": "독립 창작 예상문항",
+          "isOfficial": false,
+          "chapter": "전자회로·계측",
+          "topic": "연산증폭기 폐루프 회로",
+          "kind": "K-water 창작 모의고사 6회차",
+          "difficulty": "상",
+          "question": "이상적 반전 증폭기 Rin=6 kΩ, Rf=30 kΩ일 때 이득은?",
+          "options": [
+            "-5 V/V",
+            "5 V/V",
+            "6 V/V",
+            "-0.2 V/V"
+          ],
+          "answer": 0,
+          "explanation": "Av=−Rf/Rin=−30/6.",
+          "relation": "기존 영역·난이도 분포 기반 독립 개념 및 수치 변형",
+          "status": "auto",
+          "reviewStatus": "구조 검사 완료, 전문 검수 미완료",
+          "source": {
+            "name": "K-water 독립 제작 예상문제 (공식 기출 아님)",
+            "url": null,
+            "checkedDate": "2026-12-03",
+            "type": "자체 창작"
+          }
+        },
+        {
+          "id": "KW-ORIG-6-33",
+          "number": 33,
+          "round": 6,
+          "origin": "독립 창작 예상문항",
+          "isOfficial": false,
+          "chapter": "전자회로·계측",
+          "topic": "BJT·FET 특성",
+          "kind": "K-water 창작 모의고사 6회차",
+          "difficulty": "중",
+          "question": "MOSFET의 이상적 정상 DC 게이트 전류는?",
+          "options": [
+            "드레인 전류와 같음",
+            "항상 1 A",
+            "소스전류 두 배",
+            "거의 0"
+          ],
+          "answer": 3,
+          "explanation": "절연 게이트의 DC 전류는 작다.",
+          "relation": "기존 영역·난이도 분포 기반 독립 개념 및 수치 변형",
+          "status": "auto",
+          "reviewStatus": "구조 검사 완료, 전문 검수 미완료",
+          "source": {
+            "name": "K-water 독립 제작 예상문제 (공식 기출 아님)",
+            "url": null,
+            "checkedDate": "2026-12-03",
+            "type": "자체 창작"
+          }
+        },
+        {
+          "id": "KW-ORIG-6-34",
+          "number": 34,
+          "round": 6,
+          "origin": "독립 창작 예상문항",
+          "isOfficial": false,
+          "chapter": "논리회로·디지털",
+          "topic": "CMOS 논리게이트",
+          "kind": "K-water 창작 모의고사 6회차",
+          "difficulty": "중",
+          "question": "CMOS 인버터에 논리 1이 입력되면?",
+          "options": [
+            "항상 고임피던스",
+            "항상 입력 절반",
+            "논리 0",
+            "논리 1"
+          ],
+          "answer": 2,
+          "explanation": "논리를 반전한다.",
+          "relation": "기존 영역·난이도 분포 기반 독립 개념 및 수치 변형",
+          "status": "auto",
+          "reviewStatus": "구조 검사 완료, 전문 검수 미완료",
+          "source": {
+            "name": "K-water 독립 제작 예상문제 (공식 기출 아님)",
+            "url": null,
+            "checkedDate": "2026-12-03",
+            "type": "자체 창작"
+          }
+        },
+        {
+          "id": "KW-ORIG-6-35",
+          "number": 35,
+          "round": 6,
+          "origin": "독립 창작 예상문항",
+          "isOfficial": false,
+          "chapter": "전자회로·계측",
+          "topic": "BJT 컬렉터 저항",
+          "kind": "K-water 창작 모의고사 6회차",
+          "difficulty": "상",
+          "question": "VCC=18 V, 목표 VC=7 V, IC=5 mA일 때 컬렉터 저항은?",
+          "options": [
+            "55 kΩ",
+            "2.2 kΩ",
+            "3.6 kΩ",
+            "1.4 kΩ"
+          ],
+          "answer": 1,
+          "explanation": "RC=(VCC−VC)/IC=11/5 kΩ.",
+          "relation": "기존 영역·난이도 분포 기반 독립 개념 및 수치 변형",
+          "status": "auto",
+          "reviewStatus": "구조 검사 완료, 전문 검수 미완료",
+          "source": {
+            "name": "K-water 독립 제작 예상문제 (공식 기출 아님)",
+            "url": null,
+            "checkedDate": "2026-12-03",
+            "type": "자체 창작"
+          }
+        },
+        {
+          "id": "KW-ORIG-6-36",
+          "number": 36,
+          "round": 6,
+          "origin": "독립 창작 예상문항",
+          "isOfficial": false,
+          "chapter": "논리회로·디지털",
+          "topic": "가산기·플립플롭",
+          "kind": "K-water 창작 모의고사 6회차",
+          "difficulty": "중",
+          "question": "JK 플립플롭 J=K=1일 때 다음 상태는?",
+          "options": [
+            "그대로",
+            "이전 상태 반전",
+            "항상 0",
+            "항상 1"
+          ],
+          "answer": 1,
+          "explanation": "J=K=1은 토글이다.",
+          "relation": "기존 영역·난이도 분포 기반 독립 개념 및 수치 변형",
+          "status": "auto",
+          "reviewStatus": "구조 검사 완료, 전문 검수 미완료",
+          "source": {
+            "name": "K-water 독립 제작 예상문제 (공식 기출 아님)",
+            "url": null,
+            "checkedDate": "2026-12-03",
+            "type": "자체 창작"
+          }
+        },
+        {
+          "id": "KW-ORIG-6-37",
+          "number": 37,
+          "round": 6,
+          "origin": "독립 창작 예상문항",
+          "isOfficial": false,
+          "chapter": "논리회로·디지털",
+          "topic": "카르노 맵",
+          "kind": "K-water 창작 모의고사 6회차",
+          "difficulty": "상",
+          "question": "A,B,C 순서의 F=Σm(0,2,4,6) 간소식은?",
+          "options": [
+            "C′",
+            "C",
+            "A′",
+            "B′"
+          ],
+          "answer": 0,
+          "explanation": "짝수 최소항의 C=0이다.",
+          "relation": "기존 영역·난이도 분포 기반 독립 개념 및 수치 변형",
+          "status": "auto",
+          "reviewStatus": "구조 검사 완료, 전문 검수 미완료",
+          "source": {
+            "name": "K-water 독립 제작 예상문제 (공식 기출 아님)",
+            "url": null,
+            "checkedDate": "2026-12-03",
+            "type": "자체 창작"
+          }
+        },
+        {
+          "id": "KW-ORIG-6-38",
+          "number": 38,
+          "round": 6,
+          "origin": "독립 창작 예상문항",
+          "isOfficial": false,
+          "chapter": "전자회로·계측",
+          "topic": "MOSFET 전달컨덕턴스",
+          "kind": "K-water 창작 모의고사 6회차",
+          "difficulty": "상",
+          "question": "장채널 제곱법칙 MOSFET 포화영역에서 ID=4 mA, VOV=0.7 V이면 gm은?",
+          "options": [
+            "5.71429 mS",
+            "22.85714 mS",
+            "2.8 mS",
+            "11.42857 mS"
+          ],
+          "answer": 3,
+          "explanation": "gm=2ID/VOV=11.42857 mS.",
+          "relation": "기존 영역·난이도 분포 기반 독립 개념 및 수치 변형",
+          "status": "auto",
+          "reviewStatus": "구조 검사 완료, 전문 검수 미완료",
+          "source": {
+            "name": "K-water 독립 제작 예상문제 (공식 기출 아님)",
+            "url": null,
+            "checkedDate": "2026-12-03",
+            "type": "자체 창작"
+          }
+        },
+        {
+          "id": "KW-ORIG-6-39",
+          "number": 39,
+          "round": 6,
+          "origin": "독립 창작 예상문항",
+          "isOfficial": false,
+          "chapter": "논리회로·디지털",
+          "topic": "조합논리 회로",
+          "kind": "K-water 창작 모의고사 6회차",
+          "difficulty": "중",
+          "question": "3-to-8 디코더 출력선 수는?",
+          "options": [
+            "6개",
+            "16개",
+            "8개",
+            "3개"
+          ],
+          "answer": 2,
+          "explanation": "3비트 입력 조합은 8개다.",
+          "relation": "기존 영역·난이도 분포 기반 독립 개념 및 수치 변형",
+          "status": "auto",
+          "reviewStatus": "구조 검사 완료, 전문 검수 미완료",
+          "source": {
+            "name": "K-water 독립 제작 예상문제 (공식 기출 아님)",
+            "url": null,
+            "checkedDate": "2026-12-03",
+            "type": "자체 창작"
+          }
+        },
+        {
+          "id": "KW-ORIG-6-40",
+          "number": 40,
+          "round": 6,
+          "origin": "독립 창작 예상문항",
+          "isOfficial": false,
+          "chapter": "논리회로·디지털",
+          "topic": "계수기·T 플립플롭",
+          "kind": "K-water 창작 모의고사 6회차",
+          "difficulty": "중",
+          "question": "T=1인 토글 플립플롭 6개로 구성한 이상적 이진 업 카운터의 전체 상태 수는?",
+          "options": [
+            "65 개",
+            "32 개",
+            "64 개",
+            "63 개"
+          ],
+          "answer": 2,
+          "explanation": "6비트는 2^6=64개 상태를 가진다.",
+          "relation": "기존 영역·난이도 분포 기반 독립 개념 및 수치 변형",
+          "status": "auto",
+          "reviewStatus": "구조 검사 완료, 전문 검수 미완료",
+          "source": {
+            "name": "K-water 독립 제작 예상문제 (공식 기출 아님)",
+            "url": null,
+            "checkedDate": "2026-12-03",
+            "type": "자체 창작"
+          }
+        }
+      ]
+    }
+  ]
+}
