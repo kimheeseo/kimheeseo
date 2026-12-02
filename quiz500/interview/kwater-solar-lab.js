@@ -7,7 +7,7 @@ const lab=$('solar-lab'),canvas=$('pv-canvas');
 const facility=$('facility');
 function visibility(){const on=facility.value==='imha';lab.hidden=!on;$('pv-entry').hidden=!on}
 facility.addEventListener('change',visibility);visibility();
-if(new URLSearchParams(location.search).get('facility')==='imha'){facility.value='imha';visibility()}
+if(new URLSearchParams(location.search).get('facility')==='imha'){facility.value='imha';visibility();if(location.hash==='#solar-lab')requestAnimationFrame(()=>lab.scrollIntoView({block:'start'}))}
 const rows={
 manufacture:[
 ['실리콘 원료 정제','SiO₂를 환원하고 추가 정제해 태양전지용 고순도 폴리실리콘을 만든다.','석영·환원제·에너지 → 고순도 Si','화학적 정제와 증착으로 불순물을 줄인다.','금속 불순물은 재결합과 효율 저하를 일으킨다.'],
@@ -104,7 +104,7 @@ function makeStorage(){
 function info(a){$('pv-info-title').textContent=a[0];$('pv-info').replaceChildren();['역할','입력 / 출력','핵심 원리','실무 포인트'].forEach((x,i)=>{const dt=document.createElement('dt'),dd=document.createElement('dd');dt.textContent=x;dd.textContent=a[i+1];$('pv-info').append(dt,dd)})}
 function selectComponent(name){selected=name;info(componentInfo[name]||[name,rows[tab][step][1],rows[tab][step][2],rows[tab][step][3],rows[tab][step][4]]);for(const b of document.querySelectorAll('#pv-labels button,#pv-components button'))b.classList.toggle('active',b.dataset.name===name)}
 function button(txt,fn,cl='btn'){const b=document.createElement('button');b.type='button';b.className=cl;b.textContent=txt;b.addEventListener('click',fn);return b}
-function build(){clear();selected=null;phase=0;t=0;view();if(tab==='manufacture')makeManufacture();else if(tab==='generation')makeGeneration();else makeStorage();
+function build(){clear();selected=null;phase=0;t=0;view();if(tab==='storage'){const preset=[[850,50,50],[850,50,50],[0,45,60],[1000,25,95]][step];$('pv-irr').value=preset[0];$('pv-load').value=preset[1];soc=preset[2];$('pv-soc-input').value=soc;}if(tab==='manufacture')makeManufacture();else if(tab==='generation')makeGeneration();else makeStorage();
  $('pv-progress').textContent=(step+1)+' / '+rows[tab].length+' 단계';info(rows[tab][step]);$('pv-caption').textContent=rows[tab][step][0]+' · '+rows[tab][step][2];
  $('pv-note').textContent=tab==='storage'?'노랑 DC · 하늘색 AC · 초록 충전 · 보라 방전. 입자 방향은 전력 전달 방향을 뜻하며 교류 전자의 순이동을 뜻하지 않습니다.':'교육용 단순화 모형 · 실제 치수, 입자 크기, 공정 시간과 비례하지 않습니다.';
  $('pv-steps').replaceChildren(...rows[tab].map((r,i)=>button((i+1)+'. '+r[0],()=>{step=i;build()},'btn'+(i===step?' active':''))));
